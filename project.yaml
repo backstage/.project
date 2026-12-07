@@ -25,6 +25,13 @@ repositories:
   - url: "https://github.com/backstage/charts"
   - url: "https://github.com/backstage/codemods"
   - url: "https://github.com/backstage/.project"
+  - url: "https://github.com/backstage/actions"
+  - url: "https://github.com/backstage/demo"
+  - url: "https://github.com/backstage/mkdocs-techdocs-core"
+  - url: "https://github.com/backstage/techdocs-container"
+  - url: "https://github.com/backstage/techdocs-zensical-core"
+  - url: "https://github.com/backstage/mkdocs-monorepo-plugin"
+  - url: "https://github.com/backstage/upgrade-helper"
 
 website: "https://backstage.io/"
 
