@@ -1,27 +1,30 @@
 # .project metadata for Backstage
 # Documentation: https://github.com/cncf/automation/tree/main/utilities/dot-project
 
-# TODO: Add package_managers if distributed via registries
-
 schema_version: "1.0.0"
 slug: "backstage"
 name: "Backstage"
 description: "Backstage is an open platform for building developer portals"
 type: "project"
-project_lead: "Rugvip" # TODO: AUTO-DETECTED — please verify
-slack_channels: # TODO: AUTO-DETECTED — please verify the channel(s) below
-  - name: "#out-of-the-sandbox-and-into-incubation"
-    primary: true
+project_lead: "Rugvip"
+# No CNCF Slack channel - the community is on Discord (see social below).
 
 maturity_log:
-  - phase: "incubating"
+  - phase: "sandbox"
     date: "2020-09-08T00:00:00Z"
-    issue: "https://github.com/cncf/sandbox/issues/274" # TODO: AUTO-DETECTED — please verify
+    issue: "https://github.com/cncf/sandbox/issues/274"
+  - phase: "incubating"
+    date: "2022-03-15T00:00:00Z"
+    issue: "https://github.com/cncf/toc/pull/717"
 
-repositories: # TODO: AUTO-DETECTED primary — please verify
+repositories:
   - url: "https://github.com/backstage/backstage"
     primary: true
-    # tags: [core, sig-apps] # Optional
+  - url: "https://github.com/backstage/community"
+  - url: "https://github.com/backstage/community-plugins"
+  - url: "https://github.com/backstage/charts"
+  - url: "https://github.com/backstage/codemods"
+  - url: "https://github.com/backstage/.project"
 
 website: "https://backstage.io/"
 
@@ -30,11 +33,8 @@ artwork: "https://github.com/cncf/artwork/tree/main/projects/backstage"
 adopters:
   path: "https://github.com/backstage/backstage/blob/master/ADOPTERS.md"
 
-
-# TODO: Add package manager identifiers if your project is distributed via registries
-# package_managers:
-#   docker: "backstage/backstage"
-
+package_managers:
+  npm: "@backstage/create-app"
 
 security:
   policy:
@@ -47,13 +47,19 @@ governance:
     path: "https://github.com/backstage/backstage/blob/master/CONTRIBUTING.md"
   code_of_conduct:
     path: "https://github.com/backstage/backstage/blob/master/CODE_OF_CONDUCT.md"
+  codeowners:
+    path: "https://github.com/backstage/backstage/blob/master/.github/CODEOWNERS"
+  governance_doc:
+    path: "https://github.com/backstage/community/blob/main/GOVERNANCE.md"
+  roles_and_teams:
+    path: "https://github.com/backstage/backstage/blob/master/OWNERS.md"
 
 legal:
   license:
     path: "https://github.com/backstage/backstage/blob/master/LICENSE"
   identity_type:
-    has_dco: true # AUTO-DETECTED — please verify
-    has_cla: false # AUTO-DETECTED — please verify
+    has_dco: true
+    has_cla: false
     dco_url:
       path: "https://developercertificate.org/"
 
@@ -61,9 +67,16 @@ documentation:
   readme:
     path: "https://github.com/backstage/backstage/blob/master/README.md"
 
+audits:
+  - date: "2022-08-23T00:00:00Z"
+    type: "security"
+    url: "https://backstage.io/blog/2022/08/23/backstage-security-audit/"
+
+social:
+  discord: "https://discord.gg/backstage-687207715902193673"
+
 landscape:
   category: "App Definition and Development"
   subcategory: "Application Definition & Image Build"
 
-# CLOMonitor Score: 72/100
-# Documentation: 97 | License: 43 | Best Practices: 95 | Security: 45
+# CLOMonitor: https://clomonitor.io/projects/cncf/backstage

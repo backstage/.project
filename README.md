@@ -13,6 +13,8 @@ This repository holds the canonical metadata for [Backstage](https://backstage.i
 | `.github/workflows/validate.yaml` | CI — validates `project.yaml` and `maintainers.yaml` on every PR |
 | `.github/workflows/update-landscape.yml` | Automatically proposes landscape updates when `project.yaml` changes |
 
+> **Slack:** Backstage does not use CNCF Slack; the community is on [Discord](https://discord.gg/backstage-687207715902193673).
+
 ## Keeping metadata up to date
 
 Open a pull request against this repository to update any metadata field.
